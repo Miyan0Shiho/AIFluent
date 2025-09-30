@@ -1,0 +1,7 @@
+# This file defines the Python backend service dependencies
+
+fastapi==0.68.0
+uvicorn[standard]==0.15.0
+openai==0.28.1
+python-multipart==0.0.5
+pydantic==1.8.2

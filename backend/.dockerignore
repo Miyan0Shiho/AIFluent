@@ -1,0 +1,59 @@
+# 2025-1-15 23:12:41 [Trae] 创建后端.dockerignore文件
+# 该文件用于指定Docker构建过程中需要忽略的文件和目录
+
+# Python相关
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+.coverage.*
+.cache
+.pytest_cache
+.pytest_cache/
+eggs/
+*.egg-info/
+dist/
+build/
+
+# 环境变量文件
+.env
+.env.local
+.env.*.local
+
+# 编辑器相关
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Git相关
+.git
+.gitignore
+
+# 日志文件
+*.log
+
+# 数据库文件
+*.db
+*.sqlite
+
+# 虚拟环境
+venv/
+env/
+.venv/
+.env/
+
+# 其他
+.coverage
+.coverage.*
+.cache
+.pytest_cache
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
